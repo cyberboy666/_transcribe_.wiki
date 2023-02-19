@@ -44,12 +44,14 @@ next check the jumpers are set like this:
  
 6. also when button is pressed on nanokontroller we should now see a printout in serial monitor:
  
+```
 32<-note (midiParam1)
 0<-channel (midiChannel)
 176<-command (midiCommand)
 127<-value (midiParam2)
 
 VCC:AOF<-cmd
+```
  
 7. on the mixer i have one channel set to "MATTE" which outputs white, other channel is set to source_1 which is outputting black - monitoring the display receiving output from the mixer i can see that moving the t-bar wipes image between black and white
  
