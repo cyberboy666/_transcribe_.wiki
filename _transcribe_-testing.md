@@ -45,6 +45,3 @@ now we test by:
 ### exceptions
 
 this tests everything except the connections on 3.5mm serial outputs... would just need to make a custom converter cable for this to test it on computer... or could plug it into an ave55 (which it was added for) and see that it works to control with serial
-
-# troubleshooting
-
